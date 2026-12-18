@@ -1,0 +1,13 @@
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4
+imbalanced-learn>=0.12
+xgboost>=2.0
+lightgbm>=4.0
+shap>=0.45
+jupyter
+nbconvert
+reportlab>=4.0
